@@ -1,0 +1,32 @@
+# Tradução em Português do Brasil para KDE Windows Modern Task View.
+# Copyright (C) 2026
+# This file is distributed under the same license as the KDE-Windows-Modern package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: KDE-Windows-Modern\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-16 12:46+0100\n"
+"PO-Revision-Date: 2026-12-19 19:30-0300\n"
+"Last-Translator: Usuario Fedora\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: plasma/applets/org.kde.windowsmodern.taskview/contents/ui/main.qml:69
+msgctxt "@action:button taskbar button"
+msgid "Task View"
+msgstr "Visão de Tarefas"
+
+#: plasma/applets/org.kde.windowsmodern.taskview/contents/ui/main.qml:70
+msgctxt "@info:tooltip"
+msgid "Show all windows and desktops"
+msgstr "Mostrar todas as janelas e áreas de trabalho"
+
+#: plasma/applets/org.kde.windowsmodern.taskview/contents/ui/main.qml:75
+msgctxt "@info:tooltip"
+msgid "Task View"
+msgstr "Visão de Tarefas"
